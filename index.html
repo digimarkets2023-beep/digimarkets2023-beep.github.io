@@ -37,15 +37,16 @@
 </ul>
 
 <h2>Summary</h2>
-<p>These apps do not require an account and do not collect, store, or share any
-personal information about you. They are designed to work offline, and all your
-game settings and scores are kept only on your own device.</p>
+<p>None of these apps needs an account, an email address or a password. Playing on
+your own phone works without internet, and your games and settings are kept on
+your device. <strong>Chess Master</strong> also has optional online features that
+store a small amount of data, described below. The other games store nothing on
+our servers.</p>
 
-<h2>What these apps do not do</h2>
+<h2>What we do not ask for</h2>
 <ul>
-  <li>They do not ask you to sign up or log in.</li>
-  <li>They do not collect your name, email address, contacts, or location.</li>
-  <li>They do not use a server to store your games, scores, or settings — everything stays on your device.</li>
+  <li>We do not ask for your real name, email address, phone number, contacts or location.</li>
+  <li>We do not ask you to sign up with an email address or a password.</li>
 </ul>
 
 <h2>Advertising</h2>
@@ -57,18 +58,37 @@ ourselves. You can learn more about how Google uses this information, and manage
 your ad personalization settings, at
 <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
 
-<h2>Online play (Chess Master only)</h2>
-<p>Chess Master's optional "Host a Game" / "Join a Game" feature connects two
-devices directly using a temporary, randomly generated room code, so two people
-can play together. The connection is peer-to-peer: moves travel directly between
-the two players' devices. No game data, chat, or personal information is stored
-on any server operated by us. It uses standard, publicly available internet
-infrastructure (a connection-broker and relay servers) only to help two devices
-find each other; no account or personal information is required.</p>
+<h2>Chess Master: what the online parts store</h2>
+<p>When Chess Master is online it creates a random, anonymous ID (Firebase
+Anonymous Authentication, a Google service). With this ID we store the following
+in Google's Firebase Realtime Database:</p>
+<ul>
+  <li><strong>Your username</strong>, only if you choose one. Other players can see it. Please do not use your real name.</li>
+  <li><strong>One mark per day</strong> that the app was used online, so that we can count how many people play each day. You can switch this off in your profile in the app.</li>
+  <li><strong>Leaderboard scores</strong>, only while the leaderboard is open and you have a username: number of puzzles solved, best streak, a rating, and games won, drawn and lost against the computer. Other players can see these next to your username.</li>
+  <li><strong>A temporary connection code</strong> during a Quick Match search. It is removed when the search ends.</li>
+</ul>
+<p>Like any internet service, Google's servers see the IP address of your connection.</p>
+
+<h2>Deleting your Chess Master data</h2>
+<p>Open the app, tap the profile button and choose "Delete my username and
+scores". This removes your username, your scores and the anonymous ID. The daily
+marks are not removed by this button; they hold only the random ID and the day.
+You can also write to the address below.</p>
+
+<h2>Online games with another player</h2>
+<p>Chess Master, 2048, Tic-Tac-Toe and Memory Match let two people play online.
+Snake has no online play. An online game connects the two players' devices
+directly (peer-to-peer). A connection-broker service, and sometimes a relay
+server, helps the devices find each other and sees their IP addresses. Your moves
+go to the other player's device, together with your Chess Master username if you
+have one, and each device can see the other's IP address. We do not store online
+games.</p>
 
 <h2>Children's privacy</h2>
-<p>These apps do not knowingly collect any personal information from anyone,
-including children.</p>
+<p>We do not knowingly collect names, contact details or location from anyone,
+including children. If you believe a child has chosen a username that identifies
+them, write to the address below and we will remove it.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, an updated version will be posted at this same web
@@ -79,7 +99,7 @@ address with a new "last updated" date.</p>
 <a href="mailto:digimarkets2023@gmail.com">digimarkets2023@gmail.com</a>.</p>
 
 <footer>
-  Last updated: 7 October 2026.
+  Last updated: 27 December 2026.
 </footer>
 </div>
 </body>
